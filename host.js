@@ -1,7 +1,7 @@
 var room = HBInit({
   token: "thr1.AAAAAGlr6HzDF-ADfhNP_w.2XmvETzPtpU",
   roomName: "🟣⚪🦁DEP.CONCEPCIÓN SALA PRIV🦁⚪🟣",
-  maxPlayers: 16,
+  maxPlayers: 20,
   password: "DEPCONCE#2026",
   public: true,
   noPlayer: true
@@ -126,7 +126,7 @@ room.onPlayerChat = function(player, message) {
   // !help
   if (cmd === "help") {
     room.sendAnnouncement(
-      "Comandos: !help | !bb | !memide",
+      "Comandos: !help:ve todos los comandos | !bb:usando el comando sales de la sala | !memide:cuanto te mide la tula qqq",
       player.id,
       0xFFFFFF,
       "bold",
